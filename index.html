@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sorry — For You 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="envelope" id="envelope" tabindex="0" role="button" aria-label="Open letter">
+      <div class="flap"></div>
+      <div class="card">💌 Click to open</div>
+    </div>
+
+    <section id="message" class="hidden card-panel">
+      <h1>Dear love,</h1>
+      <p>I'm really sorry. I hope you can forgive me. I promise to do better everyday. 💖</p>
+      <div class="controls">
+        <button id="playBtn">Play a Surprise 🎮</button>
+        <button id="showQr">Show QR to share</button>
+      </div>
+    </section>
+
+    <section id="game" class="hidden card-panel">
+      <h2>Catch the hearts 💕</h2>
+      <canvas id="heartGame" width="360" height="360"></canvas>
+      <p id="scoreText">Score: 0</p>
+      <button id="backBtn">Back</button>
+    </section>
+
+    <section id="qrSection" class="hidden card-panel">
+      <h2>Share this page</h2>
+      <div id="qrcode"></div>
+      <p><button id="downloadQr">Download QR as PNG</button></p>
+      <p class="small">Tip: Scan this QR with your phone camera to open the page in Chrome.</p>
+      <button id="closeQr">Close</button>
+    </section>
+  </main>
+
+  <!-- QRCode library (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
